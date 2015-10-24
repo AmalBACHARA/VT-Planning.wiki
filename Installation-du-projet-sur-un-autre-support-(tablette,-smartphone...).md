@@ -3,7 +3,6 @@ Pour cela, il faut aller sur votre invite de commande et lancer la commande ipco
 Ensuite il faut aller sur le site en modifiant "localhost" par votre adresse IP local. 
 Si cela, ne fonctionne pas, vérifier que wampserver est bien lancé sur votre ordinateur et que dans le fichier httpd.conf du dossier /wamp/www/ possède bien la ligne "Allow from all3 dans le paragraphe <Directory "c:/wamp/www/">. Cette balise doit contenir :
 
-#  onlineoffline tag - don't remove
 Order Deny,Allow
 Allow from all
 
