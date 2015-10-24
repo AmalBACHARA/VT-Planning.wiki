@@ -1,1 +1,0 @@
-Les différents acteurs du projet R5 sont :
