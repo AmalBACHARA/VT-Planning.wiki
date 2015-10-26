@@ -6,4 +6,4 @@ De même, la base de données pour l’emploi du temps de l’université est r�
 >Ce projet consiste à mettre en place une interface de consultation des emplois du temps qui soit adaptable sur tout type d'écran (pc, tablette, smartphone, etc.), donc responsive.
 Nous allons refaire les scripts d'accès à la base de données pour rectifier l'application.
 
->ps: Ce projet a été débuté par les étudiants de l'année dernière, nous allons prendre le relais.
+>Ps: Ce projet a été débuté par les étudiants de l'année dernière, nous allons prendre le relais.
