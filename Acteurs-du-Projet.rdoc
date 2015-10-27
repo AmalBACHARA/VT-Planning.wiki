@@ -5,8 +5,8 @@ Didier Courtaud
 
 Développeurs:
 
->-Amal BACHARA
->-Sokhna Diarra DIOP
->-Adrien MARDIL
+* Amal BACHARA
+* Sokhna Diarra DIOP
+* Adrien MARDIL
 
 
