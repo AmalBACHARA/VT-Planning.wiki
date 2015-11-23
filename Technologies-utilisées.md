@@ -1,4 +1,4 @@
-# Technologies Utilisées par les personnes de l'année passé :
+## Technologies Utilisées par les personnes de l'année passé :
 
 
 **# 1. Jquery**
@@ -39,7 +39,7 @@ En observant l'ancien projet, nous nous sommes rendu compte que dans certaines v
 ![example google charts](http://i.stack.imgur.com/ahdWl.jpg)
 Pour plus d'informations, allez sur : [https://developers.google.com/chart/](https://developers.google.com/chart/)
 
-# Technologies que nous avons utilisée : 
+## Technologies que nous avons utilisée : 
 
 **# 1. Twitter Bootstrap** 
 L'objectif principal du projet est de faire une interface simple et responsive. Twitter Boostrap permet de modifier l'interface à l'aide de classes CSS issues de la librairie. Grâce à cela, l'interface est plus ergonomique que ce soit sur ordinateur ou sur smartphone.
