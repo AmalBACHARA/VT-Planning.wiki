@@ -5,8 +5,8 @@ Responsable du projet :
 
 Développeurs:
 
-* Amal BACHARA
-* Sokhna Diarra DIOP
-* Adrien MARDIL
+* Amal BACHARA : Maintien de GitHub / lien entre l'interface et la base de données 
+* Sokhna Diarra DIOP : Modification de l'interface / utilisation du serveur du groupe R4 / récupération des informations
+* Adrien MARDIL : Modification de l'interface / lien entre l'interface et la base de données
 
 
