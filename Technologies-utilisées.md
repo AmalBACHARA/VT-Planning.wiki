@@ -1,4 +1,4 @@
-## Technologies Utilisées par les personnes de l'année passé :
+## Technologies Utilisées par les étudiants de l'année passée :
 
 
 **# 1. Jquery**
@@ -39,7 +39,7 @@ En observant l'ancien projet, nous nous sommes rendu compte que dans certaines v
 ![example google charts](http://i.stack.imgur.com/ahdWl.jpg)
 Pour plus d'informations, allez sur : [https://developers.google.com/chart/](https://developers.google.com/chart/)
 
-## Technologies que nous avons utilisée : 
+## Technologies que nous avons utilisées : 
 
 **# 1. Twitter Bootstrap** 
 L'objectif principal du projet est de faire une interface simple et responsive. Twitter Boostrap permet de modifier l'interface à l'aide de classes CSS issues de la librairie. Grâce à cela, l'interface est plus ergonomique que ce soit sur ordinateur ou sur smartphone.
@@ -49,5 +49,6 @@ Pour plus d'informations, allez sur : [http://getbootstrap.com/](http://getboots
 
 **# 2. Node.JS**
 Cette technologie permet de faire du Javascript dans le serveur. De ce fait, elle nous permet de lier notre base de données à notre interface. Node.js bénéficie de la puissance de JavaScript pour proposer une toute nouvelle façon de développer des sites web dynamiques.
+La motivation sur l'utilisation de cette technologie réside du fait que le groupe R4 l'utilise.
 
 Pour plus d'information, allez sur : [OpenClassroom Node.js](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/node-js-mais-a-quoi-ca-sert)
