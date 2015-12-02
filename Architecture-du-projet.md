@@ -9,7 +9,7 @@ Concernant cette architecture, le projet est divisé en plusieurs dossiers afin 
 * ics : ce dossier est le fichier où les requêtes SQL pour l'agenda sont appelées 
 * css : dans ce dossier se trouve tous les fichers de style
 * img : il contient toutes les images utilisées dans l'interface
-* js : à partir de ce dossier, toutes les fonctionnalités de l'interface sont générées grâce à du code javascript
+* js : à partir de ce dossier, toutes les fonctionnalités de l'interface sont générées grâce à du code javascript (gestion des affichages des pages selon les actions et l'utilisateur)
 * script : dans ce dossier vous trouverez tous les fichiers .php pour la mise en place des requêtes SQL pour l'appel de la base de données, il y a aussi le fichier EventCalendar.php où l'appel du calendrier de l'utilisateur est fait. Si la base de données venait à être modifiée, il faudra modifier les requêtes utilisés dans ces fichiers
 * template : dans ce dossier se trouve tous les templace d'affichage de l'interface. En cas de modification de l'interface, ceux sont ces fichiers qui doivent être modifiés
 
