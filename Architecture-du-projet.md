@@ -1,6 +1,6 @@
 Pour la réalisation du projet, nous avons récupéré le code des personnes de l'an passé ([Projet-R-D](https://github.com/edmondsnadane/Projet-R-D)). Nous avons donc gardé leur architecture qui était trés bien agencé.
 
-Concernant cette architecture, le projet est divisé dans plusieurs dossier :
+Concernant cette architecture, le projet est divisé en plusieurs dossiers afin de mieux se retrouver:
 
 * API : dans ce dossier se trouve toutes les librairies utilisées dans le projet, tels que BootStrap, Smarty...
 * config : ce dossier possède le fichier config.php permettant la connexion à la base de donnée, c'est dans ce fichier que le nom de la base utilisée est ajouté.
