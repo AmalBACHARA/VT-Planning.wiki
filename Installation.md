@@ -9,5 +9,3 @@ Etape 3: créer sur MYSQL la base de données en la nommant : "vt_agenda"
 Etape 4 : Une fois le clone fini, récuperer le fichier dumpVT.sql disponible dans www\Projet-R-D\Bdd et le lancer depuis MYSQL (base : "vt_agenda" et onglet : "SQL")
 
 Etape 5 : Vous pouvez à présent lancer le projet à partir de l'adresse suivante : http://localhost/VT-Planning/Code
-
-source: wiki du projet de l'année dernière
