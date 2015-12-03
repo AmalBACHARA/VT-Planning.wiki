@@ -52,6 +52,6 @@ Cette technologie permet de faire du Javascript dans le serveur. De ce fait, ell
 La motivation sur l'utilisation de cette technologie réside du fait que le groupe R4 l'utilise.
 Pour plus d'information, allez sur : [OpenClassroom Node.js](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/node-js-mais-a-quoi-ca-sert)
 
-**# 2. PhpMyAdmin**
+**# 3. PhpMyAdmin**
 Pour les tests des requêtes 
 
