@@ -50,8 +50,8 @@ Pour plus d'informations, allez sur : [http://getbootstrap.com/](http://getboots
 **# 2. Node.JS**
 Cette technologie permet de faire du Javascript dans le serveur. De ce fait, elle nous permet de lier notre base de données à notre interface. Node.js bénéficie de la puissance de JavaScript pour proposer une toute nouvelle façon de développer des sites web dynamiques.
 La motivation sur l'utilisation de cette technologie réside du fait que le groupe R4 l'utilise.
+Pour plus d'information, allez sur : [OpenClassroom Node.js](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/node-js-mais-a-quoi-ca-sert)
 
 **# 2. PhpMyAdmin**
 Pour les tests des requêtes 
 
-Pour plus d'information, allez sur : [OpenClassroom Node.js](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/node-js-mais-a-quoi-ca-sert)
