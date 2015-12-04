@@ -1,0 +1,1 @@
+[Télécharger le guide d'utilisation via le lien suivant ](https://github.com/AmalBACHARA/VT-Planning/blob/master/Documentation/AIDE_VT_AGENDA.pptx)
