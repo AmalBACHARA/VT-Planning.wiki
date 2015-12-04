@@ -1,23 +1,23 @@
-Pour la réalisation du projet, nous avons récupéré le code des personnes de l'an passé ([Projet-R-D](https://github.com/edmondsnadane/Projet-R-D)). Nous avons donc gardé leur architecture qui était trés bien agencé.
+Pour la réalisation du projet, nous avons récupéré le code des personnes de l'an passé ([Projet-R-D](https://github.com/edmondsnadane/Projet-R-D)). Nous avons donc gardé leur architecture qui était très bien agencé.
 
 Concernant cette architecture, le projet est divisé en plusieurs dossiers afin de mieux se retrouver:
 
-|--- API/
-|--- BD/
-|--- config/
-|--- css/
-|--- Doc_tmpls/
-|    |--- tmpls/
-|--- img/
-|--- js/
-|--- RSS/
-|--- RSSetudiant/
-|--- script/
-|--- template/
-|    |--- include/
-|--- templates_c/
-|--- .gitignore/
-|--- index.php/
+* |--- API/ 
+* |--- BD/ 
+* |--- config/ 
+* |--- css/
+* |--- Doc_tmpls/
+* |    |--- tmpls/
+* |--- img/
+* |--- js/
+* |--- RSS/
+* |--- RSSetudiant/
+* |--- script/
+* |--- template/
+* |    |--- include/
+* |--- templates_c/
+* |--- .gitignore/
+* |--- index.php/
 
 
 * API : dans ce dossier se trouve toutes les librairies utilisées dans le projet, tels que BootStrap, Smarty...
