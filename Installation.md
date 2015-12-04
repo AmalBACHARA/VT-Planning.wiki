@@ -8,6 +8,8 @@ Etape 3: créer sur MYSQL la base de données en la nommant : "vt_agenda"
 
 Etape 4 : Une fois le clone fini, récupérer le fichier VT_ano.zip disponible dans www\VT-Planning\Code\BD et le lancer depuis MYSQL (base : "vt_agenda" et onglet : "SQL")
 
-Etape 5 : Récupérez www\VT-Planning\Doc_tmpls le répertoire tmpls et coller le directement dans le dossier www\VT-Planning\Code
+Etape 5 : Récupérez dans www\VT-Planning\Doc_tmpls le répertoire tmpls et coller le directement dans www\VT-Planning\Code
 
 Etape 6 : Vous pouvez à présent lancer le projet à partir de l'adresse suivante : http://localhost/VT-Planning/Code
+
+Note: Tous les mots de passe sont à "test"
