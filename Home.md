@@ -1,4 +1,4 @@
-![Visual Timetabling](http://visual.timetabling.free.fr/images/logo.gif)
+\\\![Visual Timetabling](http://visual.timetabling.free.fr/images/logo.gif)
 #PLAN 
 
 *  [Introduction](https://github.com/AmalBACHARA/VT-Planning/wiki/Introduction)
