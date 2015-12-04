@@ -2,6 +2,24 @@ Pour la réalisation du projet, nous avons récupéré le code des personnes de 
 
 Concernant cette architecture, le projet est divisé en plusieurs dossiers afin de mieux se retrouver:
 
+|--- API/
+|--- BD/
+|--- config/
+|--- css/
+|--- Doc_tmpls/
+|    |--- tmpls/
+|--- img/
+|--- js/
+|--- RSS/
+|--- RSSetudiant/
+|--- script/
+|--- template/
+|    |--- include/
+|--- templates_c/
+|--- .gitignore/
+|--- index.php/
+
+
 * API : dans ce dossier se trouve toutes les librairies utilisées dans le projet, tels que BootStrap, Smarty...
 * config : ce dossier possède le fichier config.php permettant la connexion à la base de donnée, c'est dans ce fichier que le nom de la base utilisée est ajouté.
 * RSS : ce dossier possède tous les fichiers pour les flux rss généraux
